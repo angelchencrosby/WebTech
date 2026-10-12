@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students Registration Form</title>
+</head>
+<body>
+
+    <h1>Student Registration Form</h1>
+    <form>
+        <label>Full Name:</label>
+        <input type="text" name="fullname" placeholder="Enter your full name" required>
+        <br><br>
+
+        <label>Student ID:</label>
+        <input type="text" name="studentid" required
+            placeholder="Enter your student ID">
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="example@email.com" required>
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" name="password" minlength="8" required
+                placeholder="Enter your Password">
+        <br><br>
+
+        <label>Birthday:</label>
+        <input type="date" name="birthday">
+        <br><br>
+
+        <label>Gender:</label>
+        <br>
+
+        <input type="radio" name="gender" value="male">
+        <label>Male</label>
+
+        <input type="radio" name="gender" value="female">
+        <label>Female</label>
+
+        <input type="radio" name="gender" value="other">
+        <label>Other</label>
+
+        <br><br>
+
+        <label>Program:</label>
+
+        <select name="program">
+            <option>BSIT</option>
+            <option>BSCS</option>
+            <option>BSMMA</option>
+        </select>
+
+        <br><br>
+
+        <label>Hobbies:</label>
+        <br>
+
+        <input type="checkbox" name="hobby" value="music">
+        <label>Listening to Music</label>
+
+        <input type="checkbox" name="hobby" value="reading">
+        <label>Reading</label>
+
+        
+        <input type="checkbox" name="hobby" value="watching">
+        <label>Watching Movies</label>
+
+        
+        <input type="checkbox" name="hobby" value="hiking">
+        <label>Hiking</label>
+
+        <br><br>
+
+        <label>Address:</label>
+        <br>
+
+        <textarea name="address" rows="4" cols="40" 
+            placeholder="Enter your complete address"></textarea>
+
+        <br><br>
+
+        <label>Comments:</label>
+        <br>
+
+        <textarea name="comments" rows="4" cols="40"
+            maxlength="200"
+            placeholder="Enter your comments"></textarea>
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+
+        <button type="reset">Reset</button>
+
+    </form>
+</body>
+</html>
